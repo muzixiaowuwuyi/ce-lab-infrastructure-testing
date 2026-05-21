@@ -26,8 +26,9 @@ fi
  
 # Run convention checks
 echo "  Running convention checks..."
-if ! ./scripts/validate-conventions.sh > /dev/null 2>&1; then
-  echo "  FAIL: Convention checks failed. Run: ./scripts/validate-conventions.sh"
+# if ! ./scripts/validate-conventions.sh > /dev/null 2>&1; then
+if ! ./scripts/validate-conventions.py > /dev/null 2>&1; then
+  echo "  FAIL: Convention checks failed. Run: ./scripts/validate-conventions.py"
   exit 1
 fi
  
